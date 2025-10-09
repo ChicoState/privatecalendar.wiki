@@ -3,14 +3,18 @@
 - Highlight what insights are most important for stakeholders to know.
 - Keep this high-level — what you **learned**, not just what you **did**.
 
-## Design Artifacts
-- [Sketches](./sketches)
-- [Personas and Scenarios](./personas-and-scenarios)
+# Sketches
 
----
+![!!!Caption for image!!!](!!!filename.png!!!)
 
-### Summary of Work Completed
-- Identified user groups and needs through [your research methods].
-- Analyzed competitors to understand best UX practices in similar products.
-- Created initial sketches and user personas to guide design direction.
-- Summarized findings and design recommendations in [Phase I Report](./phaseI).
+!!!Give context by explaining each sketch image!!!
+
+# Personas
+
+![](!!!image_filename.png!!!)
+
+!!!Persona!!!
+
+# Scenarios
+
+!!!Scenario!!!
