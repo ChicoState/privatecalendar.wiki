@@ -5,7 +5,7 @@
 
 # Sketches
 
-![!!!Caption for image!!!](!!!filename.png!!!)
+
 ![processed-4DBA004C-844F-47FF-8FAE-C06FD0B4614B](https://github.com/user-attachments/assets/967f37a4-6f2a-45c7-9e3c-f44a862e4c4d)
 ![processed-8BC559CB-33BF-40EB-A4BA-7B446E23B570](https://github.com/user-attachments/assets/e74802b5-bb7c-43b2-a4a4-913bbbd4b73a)
 ![processed-A4CF5418-69BD-4C29-9A2F-30AFBDD97830](https://github.com/user-attachments/assets/095c53f6-099a-4e5e-9002-3a7482b06e2a)
