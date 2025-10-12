@@ -6,7 +6,8 @@
 # Sketches
 
 ![!!!Caption for image!!!](!!!filename.png!!!)
-[annotated-1758835119.9027119-1.jpg.pdf](https://github.com/user-attachments/files/22868074/annotated-1758835119.9027119-1.jpg.pdf)
+<img width="773" height="685" alt="Screenshot 2025-10-11 180758" src="https://github.com/user-attachments/assets/0b61fd02-828d-478c-8868-e7e06c32be14" />
+
 
 !!!Give context by explaining each sketch image!!!
 
