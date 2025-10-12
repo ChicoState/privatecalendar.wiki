@@ -6,7 +6,7 @@ Our private calendar project aims to provide users with a secure, efficient, and
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+For this research phase, we conducted a heuristic evaluation to identify usability strengths and weaknesses in existing calendar systems. This focused on assessing user interface, efficiency, and user control based on usability principles. We also performed a competitive analysis by evaluating Proton Calendar, paying special attention to its privacy features user experience.
 
 ## Findings
 
