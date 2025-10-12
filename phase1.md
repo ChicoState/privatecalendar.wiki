@@ -2,19 +2,19 @@
 
 ## Introduction
 
-Our private calendar project aims to provide users with a secure, efficient, and flexible way to manage their schedules. This sprint focuses on improving functionality and privacy. The key goals include allowing users to set precise event times, ensuring all data is encrypted for security, enabling users to import existing calendars, and syncing multiple calendar types into one view. Additionally, the project emphasizes a clean, streamlined interface that minimizes button presses for a smoother user experience.
+Our private calendar project aims to provide users with a secure, efficient, and flexible way to manage their schedules. This sprint focuses on creating a simple and easy to use UI as well as being able to import from other calendar apps. The key goals include allowing users to set precise event times, ensuring all data is encrypted for security, enabling users to import existing calendars, and syncing multiple calendar types into one view. We also want our application to allow for a clean, streamlined interface that minimizes button presses for a smoother user experience.
 
 ## Methods
 
-For this research phase, we conducted a heuristic evaluation to identify usability strengths and weaknesses in existing calendar systems. This focused on assessing user interface, efficiency, and user control based on usability principles. We also performed a competitive analysis by evaluating Proton Calendar, paying special attention to its privacy features user experience.
+For this research phase, we conducted a heuristic evaluation to identify usability strengths and weaknesses in existing calendar applications. This focused on assessing graphical user interface, efficiency, and user control based on usability principles. We also performed a competitive analysis by evaluating Proton Calendar, paying special attention to its privacy features user experience.
 
 ## Findings
 
-By evaluating Proton Calendar, we found that users want a calendar that’s simple and easy to use. They value instant feedback when creating events, familiar icons and wording, and easy ways to edit or delete entries. Features like automatic time detection also help prevent mistakes. Overall, users need a calendar that feels natural, efficient, and easy to control.
+By evaluating Proton Calendar, we found that users want a calendar that’s simple and easy to use. They want instant feedback when creating events, familiar icons and wording, and easy ways to edit or delete entries. Features like automatic time detection also help prevent mistakes. Overall, users need a calendar that feels natural, efficient, and easy to control.
 
 ## Conclusions
 
-After performing our Heuristic Evaluation we found that users want a calendar that’s fast, clear, and easy to use. Future designs should give quick feedback, use simple icons and labels, and make editing events easy. Features like auto time detection and color labels can help avoid mistakes. The main goal is to keep the calendar efficient, simple, and user-friendly.
+After performing our Heuristic Evaluation we found that users want a calendar that’s fast, clear, and easy to use. Future sprints should focus on giving quick feedback, using simple icons and labels, and making editing events easy. Features like auto time detection and color labels can help avoid mistakes. The main goal is to keep the calendar efficient, simple, and user-friendly.
 
 
 ## Caveats
