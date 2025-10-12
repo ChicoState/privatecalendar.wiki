@@ -10,12 +10,13 @@ For this research phase, we conducted a heuristic evaluation to identify usabili
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+By evaluating Proton Calendar, we found that users want a calendar that’s simple and easy to use. They value instant feedback when creating events, familiar icons and wording, and easy ways to edit or delete entries. Features like automatic time detection also help prevent mistakes. Overall, users need a calendar that feels natural, efficient, and easy to control.
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+After performing our Heuristic Evaluation we found that users want a calendar that’s fast, clear, and easy to use. Future designs should give quick feedback, use simple icons and labels, and make editing events easy. Features like auto time detection and color labels can help avoid mistakes. The main goal is to keep the calendar efficient, simple, and user-friendly.
+
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+A limitation of our research is that we only reviewed one calendar app since many required payment. We also haven't performed live user testing, so the findings are based on our own evaluation instead of real user feedback. 
