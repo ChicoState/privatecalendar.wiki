@@ -2,7 +2,7 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+Our private calendar project aims to provide users with a secure, efficient, and flexible way to manage their schedules. This sprint focuses on improving functionality and privacy. The key goals include allowing users to set precise event times, ensuring all data is encrypted for security, enabling users to import existing calendars, and syncing multiple calendar types into one view. Additionally, the project emphasizes a clean, streamlined interface that minimizes button presses for a smoother user experience.
 
 ## Methods
 
