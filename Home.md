@@ -6,6 +6,7 @@
 # Sketches
 
 ![!!!Caption for image!!!](!!!filename.png!!!)
+[annotated-1758835119.9027119-1.jpg.pdf](https://github.com/user-attachments/files/22868074/annotated-1758835119.9027119-1.jpg.pdf)
 
 !!!Give context by explaining each sketch image!!!
 
