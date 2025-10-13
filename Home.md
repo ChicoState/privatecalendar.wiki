@@ -1,5 +1,5 @@
 ## Executive Summary
-Competitive analysis revealed opportunities to improve how users manage and protect their schedules:
+**Competitive analysis revealed opportunities to improve how users manage and protect their schedules:**
 
    - Many calendar apps lack strong privacy or charge for encryption.
 
@@ -7,7 +7,7 @@ Competitive analysis revealed opportunities to improve how users manage and prot
 
    - Clear icons and instant feedback make managing tasks easier.
 
-Heuristic evaluation identified strengths and weaknesses:
+**Heuristic evaluation identified strengths and weaknesses:**
 
    - Icons and labels are easy to understand and follow common standards.
 
@@ -15,7 +15,7 @@ Heuristic evaluation identified strengths and weaknesses:
 
    - Limited customization and paid features reduce flexibility.
 
-New insights reflect user experience needs:
+**New insights reflect user experience needs:**
 
    - A secure calendar with built-in encryption and privacy by default.
 
@@ -23,13 +23,14 @@ New insights reflect user experience needs:
 
    - Ability to sync and import events from multiple calendar platforms.
 
-Design concepts include:
+**Design concepts include:**
 
    - Clean, clear layout for better visibility and control.
 
    - Color-coded events for easy organization.
 
    - Simple editing tools with responsive feedback to enhance user confidence.
+
 # Sketches
 
 After first launching app as well as sign in page
