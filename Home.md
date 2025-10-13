@@ -13,15 +13,15 @@
 
    - Event creation gives quick confirmation and reduces errors.
 
-   - Limited customization and paid features reduce flexibility.
+   - Limited customization and many features pay walled.
 
 **New personas and scenarios reflect insights reflect user experience needs:**
 
-   - A secure calendar with built-in encryption and privacy by default.
+   - A secure calendar with data privacy.
 
-   - Simple event creation with instant updates and smart time detection.
+   - Simple event creation with colored coded/categorized events.
 
-   - Ability to sync and import events from multiple calendar platforms.
+   - Ability to sync and import events from other calendar applications.
 
 **Design concepts include:**
 
@@ -29,7 +29,7 @@
 
    - Color-coded events for easy organization.
 
-   - Simple editing tools with responsive feedback to enhance user confidence.
+   - Simple editing tools with responsive feedback to enhance user experience.
 
 # Sketches
 
