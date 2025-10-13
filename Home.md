@@ -1,8 +1,35 @@
 ## Executive Summary
-- Summarize your key findings and lessons learned from analyzing users, competitors, and initial designs.
-- Highlight what insights are most important for stakeholders to know.
-- Keep this high-level — what you **learned**, not just what you **did**.
+Competitive analysis revealed opportunities to improve how users manage and protect their schedules:
 
+   - Many calendar apps lack strong privacy or charge for encryption.
+
+   Users want a simple, fast, and reliable way to create and edit events.
+
+   - Clear icons and instant feedback make managing tasks easier.
+
+Heuristic evaluation identified strengths and weaknesses:
+
+   - Icons and labels are easy to understand and follow common standards.
+
+   - Event creation gives quick confirmation and reduces errors.
+
+   - Limited customization and paid features reduce flexibility.
+
+New insights reflect user experience needs:
+
+   - A secure calendar with built-in encryption and privacy by default.
+
+   - Simple event creation with instant updates and smart time detection.
+
+   - Ability to sync and import events from multiple calendar platforms.
+
+Design concepts include:
+
+   - Clean, clear layout for better visibility and control.
+
+   - Color-coded events for easy organization.
+
+   - Simple editing tools with responsive feedback to enhance user confidence.
 # Sketches
 
 After first launching app as well as sign in page
