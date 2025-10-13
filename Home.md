@@ -3,7 +3,7 @@ Competitive analysis revealed opportunities to improve how users manage and prot
 
    - Many calendar apps lack strong privacy or charge for encryption.
 
-   Users want a simple, fast, and reliable way to create and edit events.
+   - Users want a simple, fast, and reliable way to create and edit events.
 
    - Clear icons and instant feedback make managing tasks easier.
 
