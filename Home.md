@@ -7,7 +7,7 @@
 
    - Clear icons and instant feedback make managing tasks easier.
 
-**Heuristic evaluation identified strengths but also weaknesses:**
+**Heuristic evaluation identified strengths and weaknesses:**
 
    - Icons and labels are easy to understand and follow common standards.
 
