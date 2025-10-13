@@ -7,7 +7,7 @@
 
    - Clear icons and instant feedback make managing tasks easier.
 
-**Heuristic evaluation identified strengths and weaknesses:**
+**Heuristic evaluation identified strengths but also weaknesses:**
 
    - Icons and labels are easy to understand and follow common standards.
 
@@ -15,7 +15,7 @@
 
    - Limited customization and paid features reduce flexibility.
 
-**New insights reflect user experience needs:**
+**New personas and scenarios reflect insights reflect user experience needs:**
 
    - A secure calendar with built-in encryption and privacy by default.
 
