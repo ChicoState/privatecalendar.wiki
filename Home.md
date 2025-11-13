@@ -2,7 +2,7 @@
 - [phaseI](phaseI)
 - [phaseII](phaseII)
 
-## Executive Summary
+## Phase 1: Analyzing Users, Competitors, and Initial Designs - Executive Summary
 **Competitive analysis revealed opportunities to improve how users manage and protect their schedules:**
 
    - Many calendar apps lack data privacy and those that do are pay walled.
@@ -29,7 +29,7 @@
    - Simple editing tools with responsive feedback to enhance user experience.
 
 
-
+## Phase 2: Analyzing Users, Competitors, and Initial Designs - Executive Summary
 
 **Contributions:**
   
