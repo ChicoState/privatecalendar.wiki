@@ -36,8 +36,8 @@
    - Phase 1 Executive Summary: Will W
    - Phase 1 Design Artifacts: Will W and Ismael
    - Phase 1 Report: Will W
-   - Phase 2 Executive Summary: 
-   - Phase 2 Design Artifacts: Will W 
+   - Phase 2 Executive Summary: Sage
+   - Phase 2 Design Artifacts: Will W and Ismael
    - Phase 2 Report: (Introduction, Methods, Findings) - Will W (Conclusion and Caveats) - Ismael
 
 
