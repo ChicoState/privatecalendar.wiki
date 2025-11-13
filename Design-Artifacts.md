@@ -1,6 +1,6 @@
-[Sketches](Design-Artifacts#sketches)
-[Personas](Design-Artifacts#personas)
-[Scenarios](Design-Artifacts#scenarios)
+- [Sketches](Design-Artifacts#sketches)
+- [Personas](Design-Artifacts#personas)
+- [Scenarios](Design-Artifacts#scenarios)
 # Sketches
 
 After first launching app as well as sign in page
