@@ -1,6 +1,6 @@
 - [Design Artifacts](Design-Artifacts)
 - [Personas Scenarios](Personas-Scenarios)
-- [phase1](phase1)
+- [phaseI](phaseI)
 - [phaseII](phaseII)
 
 ## Executive Summary
