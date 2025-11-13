@@ -1,3 +1,6 @@
+[Sketches](Sketches)
+[Personas](Personas)
+[Scenarios](Scenarios)
 # Sketches
 
 After first launching app as well as sign in page
