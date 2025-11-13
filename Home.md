@@ -24,6 +24,11 @@
    - Color-coded events for easy organization.
    - Simple editing tools with responsive feedback to enhance user experience.
 
+- [Design Artifacts](Design-Artifacts)
+- [Personas Scenarios](Personas-Scenarios)
+- [phase1](phase1)
+- [phaseII](phaseII)
+
 
 **Contributions:**
   
