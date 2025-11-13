@@ -1,5 +1,4 @@
 - [Design Artifacts](Design-Artifacts)
-- [Personas Scenarios](Personas-Scenarios)
 - [phaseI](phaseI)
 - [phaseII](phaseII)
 
