@@ -27,10 +27,13 @@ Calendar import view
 # Wireframes
 <img width="195" height="368" alt="Screenshot 2025-11-13 171505" src="https://github.com/user-attachments/assets/8338d5f3-5da0-4b0f-adc6-a1e4568930a4" />
 
-<img width="196" height="367" alt="Screenshot 2025-11-13 171812" src="https://github.com/user-attachments/assets/38795a07-2c3f-43f1-908d-e5744f65ba26" />
+<img width="196" height="367" alt="Screenshot 2025-11-13 171750" src="https://github.com/user-attachments/assets/f22f9eca-688a-40bf-bcf7-fee9368b153f" />
 
-<img width="197" height="369" alt="Screenshot 2025-11-13 171802" src="https://github.com/user-attachments/assets/f5f1a8b0-c8d7-4d5e-bb78-dad9261d55c1" />
+<img width="196" height="368" alt="Screenshot 2025-11-13 171825" src="https://github.com/user-attachments/assets/ca907b11-12de-4222-a95d-e852afbf582d" />
 
-<img width="196" height="367" alt="Screenshot 2025-11-13 171750" src="https://github.com/user-attachments/assets/96a974fe-f8f2-47e0-97e3-dff11798f148" />
+<img width="196" height="367" alt="Screenshot 2025-11-13 171750" src="https://github.com/user-attachments/assets/f879c5ed-4bf0-401b-8f91-405b33a704fc" />
 
-<img width="195" height="368" alt="Screenshot 2025-11-13 171505" src="https://github.com/user-attachments/assets/42f80841-bcc3-4bf5-9ae7-3a57473b6f50" />
+<img width="196" height="367" alt="Screenshot 2025-11-13 171812" src="https://github.com/user-attachments/assets/9786cbc0-2fcf-4257-9631-60b49d56d1b5" />
+
+
+
