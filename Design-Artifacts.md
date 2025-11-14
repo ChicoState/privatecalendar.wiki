@@ -27,3 +27,10 @@ Calendar import view
 # Wireframes
 <img width="195" height="368" alt="Screenshot 2025-11-13 171505" src="https://github.com/user-attachments/assets/8338d5f3-5da0-4b0f-adc6-a1e4568930a4" />
 
+<img width="196" height="367" alt="Screenshot 2025-11-13 171812" src="https://github.com/user-attachments/assets/38795a07-2c3f-43f1-908d-e5744f65ba26" />
+
+<img width="197" height="369" alt="Screenshot 2025-11-13 171802" src="https://github.com/user-attachments/assets/f5f1a8b0-c8d7-4d5e-bb78-dad9261d55c1" />
+
+<img width="196" height="367" alt="Screenshot 2025-11-13 171750" src="https://github.com/user-attachments/assets/96a974fe-f8f2-47e0-97e3-dff11798f148" />
+
+<img width="195" height="368" alt="Screenshot 2025-11-13 171505" src="https://github.com/user-attachments/assets/42f80841-bcc3-4bf5-9ae7-3a57473b6f50" />
