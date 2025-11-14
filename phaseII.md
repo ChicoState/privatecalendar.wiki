@@ -6,8 +6,9 @@ This report describes our current sprint progress and primary areas of focus for
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+During this phase we performed a cognitive walk-through which helped us see areas of improvement for our wireframes. When performing the cognitive walk-through we gave evaluators tasks to perform and had them list each step with feedback for steps the evaluators' were unsure on what to do. We used Spencer's two-question streamlined approach in order to understand if the user understood each step, and if the user is making progress towards completing their task. 
 
+We were also able to gather informal data from our Software Engineering team. The Software Engineering team performed demonstrations and asked users questions to gather informal feedback to help us see which features are redundant, which features users would like, and other areas of improvement.
 ## Findings
 
 !!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
