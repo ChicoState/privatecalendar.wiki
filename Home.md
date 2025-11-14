@@ -1,4 +1,4 @@
-- [Design Artifacts](Design-Artifacts)
+[Design Artifacts](Design-Artifacts)
 - [phaseI](phaseI)
 - [phaseII](phaseII)
 
