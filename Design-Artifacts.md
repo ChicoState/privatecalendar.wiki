@@ -1,6 +1,7 @@
 - [Sketches](Design-Artifacts#sketches)
 - [Personas](Design-Artifacts#personas)
 - [Scenarios](Design-Artifacts#scenarios)
+- [Wireframes](Design-Artifacts#wireframes)
 # Sketches
 
 After first launching app as well as sign in page
@@ -22,5 +23,7 @@ Calendar import view
 
 # Scenarios
 <img width="615" height="769" alt="Screenshot 2025-10-11 181139" src="https://github.com/user-attachments/assets/9e6c324b-d976-4867-adbf-b203000e4148" />
+
+# Wireframes
 
 
