@@ -25,5 +25,5 @@ Calendar import view
 <img width="615" height="769" alt="Screenshot 2025-10-11 181139" src="https://github.com/user-attachments/assets/9e6c324b-d976-4867-adbf-b203000e4148" />
 
 # Wireframes
-
+<img width="195" height="368" alt="Screenshot 2025-11-13 171505" src="https://github.com/user-attachments/assets/8338d5f3-5da0-4b0f-adc6-a1e4568930a4" />
 
