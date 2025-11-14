@@ -2,7 +2,7 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+This report describes our current sprint progress and primary areas of focus for Private Calendar, a calendar application designed to keep user data private while supporting integration with external calendars. During this sprint, we have concentrated on gathering user input through both informal and formal research methods to help the development of wireframes. These wireframes aim to guide the creation of a simple and efficient user interface.
 
 ## Methods
 
