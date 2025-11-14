@@ -31,7 +31,7 @@ Calendar import view
 
 <img width="196" height="368" alt="Screenshot 2025-11-13 171825" src="https://github.com/user-attachments/assets/ca907b11-12de-4222-a95d-e852afbf582d" />
 
-<img width="196" height="367" alt="Screenshot 2025-11-13 171750" src="https://github.com/user-attachments/assets/f879c5ed-4bf0-401b-8f91-405b33a704fc" />
+<img width="197" height="369" alt="Screenshot 2025-11-13 171802" src="https://github.com/user-attachments/assets/ffa82e2e-3af3-4ba9-9f3e-850ab00f67cb" />
 
 <img width="196" height="367" alt="Screenshot 2025-11-13 171812" src="https://github.com/user-attachments/assets/9786cbc0-2fcf-4257-9631-60b49d56d1b5" />
 
