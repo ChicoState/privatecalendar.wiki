@@ -35,10 +35,10 @@ Calendar import view
 
 <img width="196" height="367" alt="Screenshot 2025-11-13 171812" src="https://github.com/user-attachments/assets/9786cbc0-2fcf-4257-9631-60b49d56d1b5" />
 
-<img width="318" height="591" alt="privatecalendarSettings" src="https://github.com/user-attachments/assets/7f2b7fcf-a4ec-4ba9-b14b-d4428779e240" />
+<img width="196" height="367" alt="privatecalendarSettings" src="https://github.com/user-attachments/assets/7f2b7fcf-a4ec-4ba9-b14b-d4428779e240" />
 
-<img width="317" height="589" alt="privatecalendarImport" src="https://github.com/user-attachments/assets/e304d15a-c170-449e-9774-44da211e2543" />
+<img width="196" height="367" alt="privatecalendarImport" src="https://github.com/user-attachments/assets/e304d15a-c170-449e-9774-44da211e2543" />
 
-<img width="317" height="591" alt="privatecalendarSignUp" src="https://github.com/user-attachments/assets/879d7057-86df-4278-a076-ff52bd2fbe73" />
+<img width="196" height="367" alt="privatecalendarSignUp" src="https://github.com/user-attachments/assets/879d7057-86df-4278-a076-ff52bd2fbe73" />
 
-<img width="318" height="590" alt="privatecalendarLogin" src="https://github.com/user-attachments/assets/98cf09cf-f08a-4229-b91f-1b8170f3113d" />
+<img width="196" height="367" alt="privatecalendarLogin" src="https://github.com/user-attachments/assets/98cf09cf-f08a-4229-b91f-1b8170f3113d" />
