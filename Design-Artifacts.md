@@ -27,18 +27,34 @@ Calendar import view
 # Wireframes
 <img width="195" height="368" alt="Screenshot 2025-11-13 171505" src="https://github.com/user-attachments/assets/8338d5f3-5da0-4b0f-adc6-a1e4568930a4" />
 
-<img width="196" height="367" alt="Screenshot 2025-11-13 171750" src="https://github.com/user-attachments/assets/f22f9eca-688a-40bf-bcf7-fee9368b153f" />
-
-<img width="196" height="368" alt="Screenshot 2025-11-13 171825" src="https://github.com/user-attachments/assets/ca907b11-12de-4222-a95d-e852afbf582d" />
-
-<img width="197" height="369" alt="Screenshot 2025-11-13 171802" src="https://github.com/user-attachments/assets/ffa82e2e-3af3-4ba9-9f3e-850ab00f67cb" />
-
-<img width="196" height="367" alt="Screenshot 2025-11-13 171812" src="https://github.com/user-attachments/assets/9786cbc0-2fcf-4257-9631-60b49d56d1b5" />
-
-<img width="196" height="367" alt="privatecalendarSettings" src="https://github.com/user-attachments/assets/7f2b7fcf-a4ec-4ba9-b14b-d4428779e240" />
-
-<img width="196" height="367" alt="privatecalendarImport" src="https://github.com/user-attachments/assets/e304d15a-c170-449e-9774-44da211e2543" />
+Launch Screen
 
 <img width="196" height="367" alt="privatecalendarSignUp" src="https://github.com/user-attachments/assets/879d7057-86df-4278-a076-ff52bd2fbe73" />
 
 <img width="196" height="367" alt="privatecalendarLogin" src="https://github.com/user-attachments/assets/98cf09cf-f08a-4229-b91f-1b8170f3113d" />
+
+Upon selection, users will be taken to the Login Screen or the Sign Up Screen
+
+<img width="196" height="367" alt="Screenshot 2025-11-13 171750" src="https://github.com/user-attachments/assets/f22f9eca-688a-40bf-bcf7-fee9368b153f" />
+
+Home View, users can decide to add an event here.
+
+<img width="196" height="368" alt="Screenshot 2025-11-13 171825" src="https://github.com/user-attachments/assets/ca907b11-12de-4222-a95d-e852afbf582d" />
+
+Upon choosing to add an event, they are then to the Add Event Screen, then back to the Home Screen.
+
+<img width="197" height="369" alt="Screenshot 2025-11-13 171802" src="https://github.com/user-attachments/assets/ffa82e2e-3af3-4ba9-9f3e-850ab00f67cb" />
+
+The three lines in the top left pull up the Sidebar View where users can select different things to do.
+
+<img width="196" height="367" alt="Screenshot 2025-11-13 171812" src="https://github.com/user-attachments/assets/9786cbc0-2fcf-4257-9631-60b49d56d1b5" />
+
+Upon selecting "Tasks", users will be taken to the Tasks List Page where they can add and check off tasks.
+
+<img width="196" height="367" alt="privatecalendarSettings" src="https://github.com/user-attachments/assets/7f2b7fcf-a4ec-4ba9-b14b-d4428779e240" />
+
+Upon selecting "Settings", users will be taken to the Settings Page where they can toggle certain settings or update their account info.
+
+<img width="196" height="367" alt="privatecalendarImport" src="https://github.com/user-attachments/assets/e304d15a-c170-449e-9774-44da211e2543" />
+
+Upon selecting "Import", users will be taken to the "Import Calendar" page where they can add an existing calendar to their view.
