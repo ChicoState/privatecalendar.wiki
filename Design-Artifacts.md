@@ -41,7 +41,7 @@ Home View, users can decide to add an event here.
 
 <img width="196" height="368" alt="Screenshot 2025-11-13 171825" src="https://github.com/user-attachments/assets/ca907b11-12de-4222-a95d-e852afbf582d" />
 
-Upon choosing to add an event, they are then to the Add Event Screen, then back to the Home Screen.
+Upon choosing to add an event, they are taken to the Add Event Screen, then back to the Home Screen.
 
 <img width="197" height="369" alt="Screenshot 2025-11-13 171802" src="https://github.com/user-attachments/assets/ffa82e2e-3af3-4ba9-9f3e-850ab00f67cb" />
 
@@ -57,4 +57,4 @@ Upon selecting "Settings", users will be taken to the Settings Page where they c
 
 <img width="196" height="367" alt="privatecalendarImport" src="https://github.com/user-attachments/assets/e304d15a-c170-449e-9774-44da211e2543" />
 
-Upon selecting "Import", users will be taken to the "Import Calendar" page where they can add an existing calendar to their view.
+Upon selecting "Import", users will be taken to the Import Calendar page where they can add an existing calendar to their view.
