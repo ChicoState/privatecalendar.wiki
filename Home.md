@@ -31,6 +31,22 @@
 
 ## Phase 2: Analyzing Users, Competitors, and Initial Designs - Executive Summary
 
+- **Cognitive Walkthrough** highlighted usability issues that affected task completion:
+  - Difficulty **locating the menu icon**, which made navigating to the task list unclear.
+  - Users were **unsure how to return to the home screen** after creating an event.
+  - Inability to **delete a task without marking it complete**, revealing missing or indirect functionality.
+
+- **Informal feedback** revealed additional user expectations:
+  - Desire to **display tasks directly in the calendar view** to see events and to-dos in one place.
+  - Need for a **more consistent visual style** across pages to create a clearer and more intuitive interface.
+  - Preference for **scroll or drop-down menus for date selection** instead of manually typing dates.
+
+- **Wireframes illustrate modifications** made to address these issues:
+  - Increased **menu visibility** and clearer return paths to the home screen to strengthen intuitive navigation.
+  - Redesigned event creation inputs using **structured selection controls** for simpler and faster interactions.
+  - Improved task management by making edit and delete actions **more visible and accessible**.
+
+
 **Contributions:**
   
    - Phase 1 Executive Summary: Will W
