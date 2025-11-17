@@ -43,8 +43,8 @@
 
 **Wireframes illustrate modifications made to address these issues:**
   - Increased menu visibility and clearer return paths to the home screen to enhance natural navigation.
-  - Redesigned event creation inputs using structured selection controls to streamline the interaction.
-  - Improved task management by enabling task deletion without the requisite of marking it complete.
+  - Redesigned task-related actions to improve both visibility and accessibility.
+  - Ensured consistent styling and theming across all pages.
 
 
 **Contributions:**
