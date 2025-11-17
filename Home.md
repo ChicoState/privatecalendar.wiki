@@ -42,9 +42,9 @@
   - Preference for scroll or drop-down menus for date selection instead of manually typing dates.
 
 **Wireframes illustrate modifications made to address these issues:**
-  - Increased menu visibility and clearer return paths to the home screen to strengthen natural navigation.
-  - Redesigned event creation inputs using structured selection controls for simpler and faster interactions.
-  - Improved task management by making the delete option more visible and accessible.
+  - Increased menu visibility and clearer return paths to the home screen to enhance natural navigation.
+  - Redesigned event creation inputs using structured selection controls to streamline the interaction.
+  - Improved task management by enabling task deletion without the requisite of marking it complete.
 
 
 **Contributions:**
