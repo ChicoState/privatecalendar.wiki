@@ -1,5 +1,5 @@
 - [Design Artifacts](Design-Artifacts)
-- [phaseI](phaseI)
+- [phase I](phaseI)
 - [phaseII](phaseII)
 - [phaseIII](phaseIII)
 
