@@ -1,7 +1,7 @@
 - [Design Artifacts](Design-Artifacts)
-- [phaseI](phase I)
-- [phaseII](phaseII)
-- [phaseIII](phaseIII)
+- [phase I](phase I)
+- [phase II](phase II)
+- [phase III](phase III)
 
 ## Phase 1: Analyzing Users, Competitors, and Initial Designs - Executive Summary
 **Competitive analysis revealed opportunities to improve how users manage and protect their schedules:**
