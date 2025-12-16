@@ -7,7 +7,7 @@ We will begin by gathering background information from participants to gauge our
 
 ---
 
-**Background
+**Background**
 
 Please answer the following questions based on your experience using calendar applications. Be descriptive.
 
