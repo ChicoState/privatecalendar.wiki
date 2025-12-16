@@ -7,7 +7,7 @@ We will begin by gathering background information from participants to gauge our
 
 ---
 
-** Background
+**Background
 
 Please answer the following questions based on your experience using calendar applications. Be descriptive.
 
@@ -20,9 +20,9 @@ Please answer the following questions based on your experience using calendar ap
 
 ---
 
-** Tasks
+**Tasks
 
-*** Task 1
+***Task 1
 You have a vet appointment later this week on **Sunday at 3:00 PM**.
 
 - Mark the appointment in your calendar.
