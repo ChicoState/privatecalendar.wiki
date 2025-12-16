@@ -59,8 +59,8 @@
    - Phase 2 Design Artifacts: Will W and Ismael
    - Phase 2 Report: (Introduction, Methods, Findings) - Will W (Conclusion and Caveats) - Ismael
    - Phase 3 Executive Summary: 
-   - Phase 3 Prototype: Will and Ismael
-   - Phase 3 Report: 
+   - Phase 3 Prototype: Will W and Ismael
+   - Phase 3 Report: (Methods) - Will W
 
 
 
