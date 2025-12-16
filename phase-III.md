@@ -20,14 +20,14 @@ Please answer the following questions based on your experience using calendar ap
 
 ---
 
-**Tasks
+**Tasks**
 
-***Task 1
-You have a vet appointment later this week on **Sunday at 3:00 PM**.
+**Task 1**
+You have a vet appointment later this week on Sunday at 3:00 PM.
 
 - Mark the appointment in your calendar.
-- Specify that it is a **personal event**.
-- Add a **reminder**.
+- Specify that it is a personal event.
+- Add a reminder**.
 
 **Evaluation Questions:**
 - On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task? Why?
@@ -35,13 +35,11 @@ You have a vet appointment later this week on **Sunday at 3:00 PM**.
 
 ---
 
-### Task 2
+**Task 2**
 Today you need to:
 - Walk your dog
-- Pick up your dry cleaning
-- Print documents at Office Max
 
-Please add these tasks to your list.
+Please add this task to your list.
 
 **Evaluation Questions:**
 - On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task? Why?
@@ -49,7 +47,7 @@ Please add these tasks to your list.
 
 ---
 
-### Task 3
+**Task 3**
 You have many school-related calendar events in Canvas, and switching between calendars is inconvenient.
 
 - Import all scheduled events from **Canvas** into **Private Calendar**.
@@ -60,7 +58,7 @@ You have many school-related calendar events in Canvas, and switching between ca
 
 ---
 
-### Task 4
+**Task 4**
 The vet called and needs to reschedule your appointment to the **next day at the same time**.
 
 - Edit the existing event to reflect this change.
@@ -71,7 +69,7 @@ The vet called and needs to reschedule your appointment to the **next day at the
 
 ---
 
-### Task 5
+**Task 5**
 The vet called again and needs to **cancel the appointment until further notice**.
 
 - Update the calendar to reflect this cancellation.
@@ -82,7 +80,7 @@ The vet called again and needs to **cancel the appointment until further notice*
 
 ---
 
-## Debrief
+**Debrief**
 
 Thank you for completing the tasks. We would like to ask a few final questions to better understand your overall experience with the Private Calendar prototype.
 
