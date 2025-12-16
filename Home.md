@@ -60,7 +60,9 @@
    - Phase 2 Report: (Introduction, Methods, Findings) - Will W (Conclusion and Caveats) - Ismael
    - Phase 3 Executive Summary: 
    - Phase 3 Prototype: Will W and Ismael
+   - Phase 3 Protocol: Will W, Sage, Ismael
    - Phase 3 Report: (Methods) - Will W
+   
 
 
 
