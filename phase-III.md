@@ -98,8 +98,16 @@ The vet called again and needs to **cancel your appointment until further notice
 - On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
 - On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task on this prototype? Why?
 
----
+## Debrief
 
+Thank you for completing the tasks. We would like to ask a few final questions to better understand your overall experience with the Private Calendar prototype.
+
+- What tasks did you find easy to complete?
+- What tasks did you find difficult to complete?
+- On a scale from 1 to 5 (1 = *Very Unlikely*, 5 = *Highly Likely*), how likely would you be to use this calendar application over existing ones?
+- Is there any additional feedback you would like to provide?
+
+---
 
 ## Findings
 
