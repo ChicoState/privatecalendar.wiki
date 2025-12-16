@@ -2,6 +2,7 @@
 - [Personas](Design-Artifacts#personas)
 - [Scenarios](Design-Artifacts#scenarios)
 - [Wireframes](Design-Artifacts#wireframes)
+- [Prototype](Design-Artifacts#prototype)
 # Sketches
 
 After first launching app as well as sign in page
@@ -58,3 +59,8 @@ Upon selecting "Settings", users will be taken to the Settings Page where they c
 <img width="196" height="367" alt="privatecalendarImport" src="https://github.com/user-attachments/assets/e304d15a-c170-449e-9774-44da211e2543" />
 
 Upon selecting "Import", users will be taken to the Import Calendar page where they can add an existing calendar to their view.
+
+
+# Prototype
+
+[Prototype-2.pdf](https://github.com/user-attachments/files/24195905/Prototype-2.pdf)
