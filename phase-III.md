@@ -22,72 +22,83 @@ Please answer the following questions based on your experience using calendar ap
 
 **Tasks**
 
-**Task 1**
-You have a vet appointment later this week on Sunday at 3:00 PM.
-
-- Mark the appointment in your calendar.
-- Specify that it is a personal event.
-- Add a reminder**.
+**Task 0**
+Create a user account and then log in to the account.
 
 **Evaluation Questions:**
-- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task? Why?
-- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task? Why?
+- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
+- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task on this prototype? Why?
+
+---
+
+**Task 1**
+You have a vet appointment later this week on **Sunday at 3:00 PM**.
+
+- Mark the appointment in your calendar.
+- Specify that it is a **personal event**.
+- Add a **reminder**.
+
+**Evaluation Questions:**
+- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
+- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task on this prototype? Why?
 
 ---
 
 **Task 2**
-Today you need to:
-- Walk your dog
+You must walk your dog later today.
 
-Please add this task to your list.
+- Add this task to your list.
 
 **Evaluation Questions:**
-- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task? Why?
-- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task? Why?
+- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
+- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task on this prototype? Why?
 
 ---
 
 **Task 3**
-You have many school-related calendar events in Canvas, and switching between calendars is inconvenient.
+You finished walking the dog.
 
-- Import all scheduled events from **Canvas** into **Private Calendar**.
+- Mark the task as **complete**.
 
 **Evaluation Questions:**
-- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task? Why?
-- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task? Why?
+- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
+- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task on this prototype? Why?
 
 ---
 
 **Task 4**
+You have a lot of calendar events in Canvas for school, and it is inconvenient to switch between different calendar views.
+
+- Your Canvas event file is located on your Desktop with the filename **`events.ics`**.
+- Import all scheduled events from Canvas into **Private Calendar**.
+
+**Evaluation Questions:**
+- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
+- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task on this prototype? Why?
+
+---
+
+**Task 5**
 The vet called and needs to reschedule your appointment to the **next day at the same time**.
 
 - Edit the existing event to reflect this change.
 
 **Evaluation Questions:**
-- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task? Why?
-- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task? Why?
+- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
+- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task on this prototype? Why?
 
 ---
 
-**Task 5**
-The vet called again and needs to **cancel the appointment until further notice**.
+**Task 6**
+The vet called again and needs to **cancel your appointment until further notice**.
 
 - Update the calendar to reflect this cancellation.
 
 **Evaluation Questions:**
-- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task? Why?
-- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task? Why?
+- On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
+- On a scale from 1 to 5 (1 = *Very Dissatisfied*, 5 = *Very Satisfied*), how would you rate completing this task on this prototype? Why?
 
 ---
-
-**Debrief**
-
-Thank you for completing the tasks. We would like to ask a few final questions to better understand your overall experience with the Private Calendar prototype.
-
-- What tasks did you find easy to complete?
-- What tasks did you find difficult to complete?
-- On a scale from 1 to 5 (1 = *Very Unlikely*, 5 = *Highly Likely*), how likely would you be to use this calendar application over existing ones?
-- Is there any additional feedback you would like to provide?
 
 
 ## Findings
