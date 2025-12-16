@@ -62,5 +62,4 @@ Upon selecting "Import", users will be taken to the Import Calendar page where t
 
 
 # Prototype
-
-[Prototype-2.pdf](https://github.com/user-attachments/files/24195905/Prototype-2.pdf)
+https://www.figma.com/proto/xMo4Wbkd4OYxBLOIuMEWIM/Prototype?node-id=2008-274&starting-point-node-id=2008%3A274&t=2Y0WyedTvrsP6Wb5-1
