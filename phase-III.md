@@ -3,7 +3,7 @@
 ## Methods
 Our team will conduct a usability test of our private calendar prototype in order to determine the efficiency and learnability of our application and discover any potential drawbacks that might affect user experience. We have finalized a protocol where will invite n=6 participants to perform specific tasks using our prototype. We will be not be using the think aloud protocol so our users can focus solely on completing the tasks. We will begin by gathering background information from participants in order to gauge our demographic. We will then ask participants the following questions in order to locate areas of improvement in our application. This is our finalized protocol:
 
-**Background**
+**Background:**
    Please answer the following questions based on your experience
    using calendar applications. Be descriptive.
 
