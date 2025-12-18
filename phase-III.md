@@ -1,7 +1,7 @@
 # Phase III: Usability Evaluation
 
 ## Methods
-Our team will conduct a formative usability test of our private calendar prototype in order to determine the efficiency and learnability of our application and discover any potential drawbacks that might affect user experience. We have finalized a protocol where we will invite **n = 6** participants to perform specific tasks using our prototype. We will not be using the think-aloud protocol so our users can focus solely on completing the tasks.
+Our team will conduct a formative usability test of our private calendar [prototype](https://www.figma.com/proto/xMo4Wbkd4OYxBLOIuMEWIM/Prototype?node-id=2008-274&starting-point-node-id=2008%3A274&t=ni8bFXSlr9of4d2b-1)in order to determine the efficiency and learnability of our application and discover any potential drawbacks that might affect user experience. We have finalized a protocol where we will invite **n = 6** participants to perform specific tasks using our prototype. We will not be using the think-aloud protocol so our users can focus solely on completing the tasks.
 
 We will begin by gathering background information from participants to gauge our demographic. We will then ask participants questions related to the tasks and gather feedback in order to locate areas of improvement in our application. This is our finalized protocol.
 
