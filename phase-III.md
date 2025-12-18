@@ -115,9 +115,9 @@ Users were able to complete 92% of tasks.
 
 All tasks were able to be complete except for two:
 
-"You must walk your dog later today, add this task to your list"
+- "You must walk your dog later today, add this task to your list"
 
-"You finished walking the dog, mark the task as complete"
+- "You finished walking the dog, mark the task as complete"
 
 
 
@@ -129,5 +129,7 @@ All tasks were able to be complete except for two:
 **Distribution of Usability Scores by Task:**
 
 <img width="567" height="484" alt="b12908b7-20a0-4e23-bb52-bd0b7b696979" src="https://github.com/user-attachments/assets/fd3214a4-bff6-4c08-9c6b-5f82cfd28dc5" />
+
+Our open-ended questions revealed one common theme which was lack of application feedback when creating an event. This caused the users to be unaware if they successfully completed a task.
 ## Caveats
 
