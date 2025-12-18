@@ -131,5 +131,23 @@ All tasks were able to be complete except for two:
 <img width="567" height="484" alt="b12908b7-20a0-4e23-bb52-bd0b7b696979" src="https://github.com/user-attachments/assets/fd3214a4-bff6-4c08-9c6b-5f82cfd28dc5" />
 
 Our open-ended questions revealed one common theme which was lack of application feedback when creating an event. This caused the users to be unaware if they successfully completed a task.
+
+## Conclusions
+
+Overall, participants could complete all seven tasks, indicating that the information architecture and basic interaction flows are reasonable for a formative prototype of a private calendar application. High difficulty and satisfaction scores for most tasks (especially Task 0, 2, 3, 5, and 6) suggest that core actions such as creating an account, managing to‑do items, and editing or canceling events are fundamentally understandable and efficient once discovered. However, lower scores and confusion on specific tasks show that the current design does not always communicate what is possible or when an action has succeeded, which negatively affects perceived usability.
+
+Recommended design changes include adding clear visual confirmation when key actions are completed (for example, “Event created,” “Reminder added,” “Import complete,” or highlighting the new/updated event on the main calendar). Participants explicitly requested more “visual indicators,” and several moments of confusion (not seeing the edited event appear in the main view, not knowing whether a reminder was set, or whether the import finished) stemmed from missing feedback. Clarifying affordances, such as making the “Add Event” action discoverable from the calendar view itself, exposing a visible date selector, and surfacing reminder options more clearly, should improve both difficulty and satisfaction ratings for event‑related tasks.
+
+Despite these issues, multiple aspects of the current design are worth preserving as‑is or with minimal adjustment. The fact that several participants rated most tasks highly (“5 – Very Easy” and “5 – Very Satisfied”) indicates that the general layout, mental model (events vs tasks), and import feature match user expectations once users understand where to act. The successful completion of tasks involving importing, marking tasks complete, and cancelling events also suggests that the underlying flows are sound, and are good candidates to refine visually rather than redesign structurally.
+
+Finally, qualitative comments point to opportunities to enhance engagement and long‑term adoption through personalization and aesthetic polish. Requests for “more personable design options and features” imply that beyond basic usability, users may value customization (themes, view options, or personal categories) and a more inviting visual style for a private calendar that handles sensitive information. 
+
 ## Caveats
+
+This study was a small‑scale formative usability test with only six participants, so the findings should be interpreted as directional insights rather than statistically generalizable results. Scores and observations may have depended heavily on this particular group’s familiarity with calendar tools and with the testing environment (using a laptop in an isolated study room), which may not represent the full target user population.​
+
+Because the study did not use a think‑aloud protocol, the team relied primarily on post‑task ratings and debrief comments to infer user reasoning and pain points. Some underlying causes of confusion may remain unclear without concurrent verbal protocols or more detailed observational data. ​For example, whether participants misunderstood the concept of reminders versus simply not seeing the control was initially unclear until participants commented later.
+
+The prototype itself also imposes constraints that may limit how issues are interpreted. Certain missing or unfinished features (such as limited reminder configuration or incomplete visual states) could exaggerate perceived difficulty relative to a deployment‑ready interface. In addition, the controlled test scenario may not fully reflect real‑world workflows where files or events come from diverse sources and contexts.
+
 
