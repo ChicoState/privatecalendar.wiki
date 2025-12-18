@@ -51,7 +51,7 @@
 
 A **formative usability test** was conducted to assess the **Private Calendar prototype**.
 
-College students from Chico, CA participated in the usability test, and their interactions and feedback were documented over a 1-5 scale based on **difficulty** and user **satisfaction**.
+College students participated in the usability test, and their interactions and feedback were documented over a 1-5 scale based on **difficulty** and user **satisfaction**.
 
 Both *quantitative* usability scores and **qualitative** comments were gathered.
 
