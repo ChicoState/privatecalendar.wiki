@@ -114,7 +114,9 @@ Thank you for completing the tasks. We would like to ask a few final questions t
 Users were able to complete 92% of tasks.
 
 All tasks were able to be complete except for two:
+
 "You must walk your dog later today, add this task to your list"
+
 "You finished walking the dog, mark the task as complete"
 
 
