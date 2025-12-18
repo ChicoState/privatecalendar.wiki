@@ -136,6 +136,9 @@ All tasks were able to be complete except for two:
 <img width="567" height="484" alt="8ee06980-e70e-4c8f-aae5-63628e16ff50" src="https://github.com/user-attachments/assets/481c4dde-8be8-40c0-9f43-a53692d466a2" />
 
 
-Our open-ended questions revealed one common theme which was lack of application feedback when creating an event. This caused the users to be unaware if they successfully completed a task.
+Our open-ended questions revealed one common theme which was lack of application feedback when creating an event which caused the users to be unaware if they successfully completed a task.
+
+## Conclusion
+
 ## Caveats
 
