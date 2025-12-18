@@ -5,9 +5,9 @@
 
 ## Team Members
 
-Will Waters - Sketches, wireframes, prototype, protocols phase 1-3 reports, phase 1 and 3 executive summaries
-Ismael Tovar - Personas, wireframes, prototype, protocol, phase 2-3 reports
-Sage Becker - Phase 2 executive summary
+- Will Waters - Sketches, wireframes, prototype, protocols phase 1-3 reports, phase 1 and 3 executive summaries
+- Ismael Tovar - Personas, wireframes, prototype, protocol, phase 2-3 reports
+- Sage Becker - Phase 2 executive summary
 ---
 
 ## Phase 1: Analyzing Users, Competitors, and Initial Designs - Executive Summary
