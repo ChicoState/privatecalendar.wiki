@@ -110,8 +110,16 @@ Thank you for completing the tasks. We would like to ask a few final questions t
 ---
 
 ## Findings
+92 % tasks completed (difficulty finding the menu button to display task list)
+common feedback - users didn't know if they successfully added an event
 
-## Conclusions
+**Average Usability Score by Task:**
+
+<img width="567" height="484" alt="b12908b7-20a0-4e23-bb52-bd0b7b696979" src="https://github.com/user-attachments/assets/fd3214a4-bff6-4c08-9c6b-5f82cfd28dc5" />
+
+**Distribution of Usability Scores by Task:**
+
+<img width="575" height="455" alt="5014fac3-6448-4192-b82b-cb42ecd42cdb" src="https://github.com/user-attachments/assets/88c3fb48-3ab3-4e4e-a0b7-639d542f0817" />
 
 ## Caveats
 
