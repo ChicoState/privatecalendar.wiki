@@ -3,6 +3,12 @@
 - [Phase II - Report](phase-II)
 - [Phase III - Report](phase-III)
 
+## Team Members
+Will Waters - Sketches, wireframes, prototype, protocols phase 1-3 reports, phase 1 and 3 executive summaries
+Ismael Tovar - Personas, wireframes, prototype, protocol, phase 2-3 reports
+Sage Becker - Phase 2 executive summary
+---
+
 ## Phase 1: Analyzing Users, Competitors, and Initial Designs - Executive Summary
 **Competitive analysis revealed opportunities to improve how users manage and protect their schedules:**
 
@@ -60,18 +66,7 @@ College students participated in the usability test, and their interactions and 
 Overall, users responded positively to the prototype, but noted a need for **stronger visual cues** and **clearer confirmation** after completing actions.
 
 
-**Contributions:**
-  
-   - Phase 1 Executive Summary: Will W
-   - Phase 1 Design Artifacts: Will W and Ismael
-   - Phase 1 Report: Will W
-   - Phase 2 Executive Summary: Sage
-   - Phase 2 Design Artifacts: Will W and Ismael
-   - Phase 2 Report: (Introduction, Methods, Findings) - Will W (Conclusion and Caveats) - Ismael
-   - Phase 3 Executive Summary: Will
-   - Phase 3 Prototype: Will W and Ismael
-   - Phase 3 Protocol: Will W, Sage, Ismael
-   - Phase 3 Report: (Methods and Findings) - Will W (Conclusion and Caveats) - Ismael
+
    
 
 
