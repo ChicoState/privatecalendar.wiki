@@ -58,10 +58,10 @@
    - Phase 2 Executive Summary: Sage
    - Phase 2 Design Artifacts: Will W and Ismael
    - Phase 2 Report: (Introduction, Methods, Findings) - Will W (Conclusion and Caveats) - Ismael
-   - Phase 3 Executive Summary: 
+   - Phase 3 Executive Summary: Sage
    - Phase 3 Prototype: Will W and Ismael
    - Phase 3 Protocol: Will W, Sage, Ismael
-   - Phase 3 Report: (Methods) - Will W
+   - Phase 3 Report: (Methods and Findings) - Will W (Conclusion and Caveats) - Ismael
    
 
 
