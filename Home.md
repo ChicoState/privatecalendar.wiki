@@ -53,7 +53,7 @@ A **formative usability test** was conducted to assess the **Private Calendar pr
 
 College students participated in the usability test, and their interactions and feedback were documented over a 1-5 scale based on **difficulty** and user **satisfaction**.
 
-Both *quantitative* usability scores and **qualitative** comments were gathered.
+Both **quantitative** usability scores and **qualitative** comments were gathered.
 
 Findings showed that participants successfully **92% of tasks**, demonstrating effective core functionality.
 
