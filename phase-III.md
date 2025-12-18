@@ -32,11 +32,11 @@ Create a user account and then log in to the account.
 ---
 
 **Task 1**
-You have a vet appointment later this week on **Sunday at 3:00 PM**.
+You have a vet appointment later this week on Sunday at 3:00 PM.
 
 - Mark the appointment in your calendar.
-- Specify that it is a **personal event**.
-- Add a **reminder**.
+- Specify that it is a personal event.
+- Add a reminder.
 
 **Evaluation Questions:**
 - On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
@@ -58,7 +58,7 @@ You must walk your dog later today.
 **Task 3**
 You finished walking the dog.
 
-- Mark the task as **complete**.
+- Mark the task as complete.
 
 **Evaluation Questions:**
 - On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
@@ -69,8 +69,8 @@ You finished walking the dog.
 **Task 4**
 You have a lot of calendar events in Canvas for school, and it is inconvenient to switch between different calendar views.
 
-- Your Canvas event file is located on your Desktop with the filename **`events.ics`**.
-- Import all scheduled events from Canvas into **Private Calendar**.
+- Your Canvas event file is located on your Desktop with the filename `events.ics`.
+- Import all scheduled events from Canvas into Private Calendar.
 
 **Evaluation Questions:**
 - On a scale from 1 to 5 (1 = *Very Difficult*, 5 = *Very Easy*), how would you rate completing this task on this prototype? Why?
@@ -79,7 +79,7 @@ You have a lot of calendar events in Canvas for school, and it is inconvenient t
 ---
 
 **Task 5**
-The vet called and needs to reschedule your appointment to the **next day at the same time**.
+The vet called and needs to reschedule your appointment to the next day at the same time.
 
 - Edit the existing event to reflect this change.
 
@@ -90,7 +90,7 @@ The vet called and needs to reschedule your appointment to the **next day at the
 ---
 
 **Task 6**
-The vet called again and needs to **cancel your appointment until further notice**.
+The vet called again and needs to cancel your appointment until further notice.
 
 - Update the calendar to reflect this cancellation.
 
@@ -110,8 +110,14 @@ Thank you for completing the tasks. We would like to ask a few final questions t
 ---
 
 ## Findings
-92 % tasks completed (difficulty finding the menu button to display task list)
-common feedback - users didn't know if they successfully added an event
+
+Users were able to complete 92% of tasks.
+
+All tasks were able to be complete except for two:
+"You must walk your dog later today, add this task to your list"
+"You finished walking the dog, mark the task as complete"
+
+
 
 **Average Usability Score by Task:**
 
